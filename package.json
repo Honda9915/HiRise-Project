@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@toolbox-sdk/server": "^1.6.0"
+  }
+}

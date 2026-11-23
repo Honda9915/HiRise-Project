@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "hirise-mysql": {
+      "command": "e:/HiRise Project/.venv/Scripts/python.exe",
+      "args": [
+        "e:/HiRise Project/mysql_mcp_server.py"
+      ],
+      "env": {
+        "MYSQL_HOST": "localhost",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "root",
+        "MYSQL_PASSWORD": "",
+        "MYSQL_DATABASE": "hirise_automation"
+      }
+    }
+  }
+}

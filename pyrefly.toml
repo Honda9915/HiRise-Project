@@ -1,0 +1,9 @@
+# Pyrefly configuration file
+preset = "basic"
+
+project-excludes = [
+    "**/node_modules/**",
+    "**/.venv/**",
+    "**/.vs/**",
+    "**/__pycache__/**"
+]
